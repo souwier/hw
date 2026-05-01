@@ -1,0 +1,5 @@
+﻿  Source.cpp
+C:\Users\Admin\source\repos\Project6\Project6\Header1.h(33,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source.cpp')
+  
+  Project6.vcxproj -> C:\Users\Admin\source\repos\Project6\x64\Debug\Project6.exe
